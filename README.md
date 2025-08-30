@@ -1,2 +1,2 @@
 # dashboard
-Next.js project
+Next.js project to build dashboard
